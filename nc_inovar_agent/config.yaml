@@ -1,0 +1,34 @@
+name: NC Inovar Agente
+version: "1.0.0"
+slug: nc_inovar_agent
+description: Liga este Home Assistant ao NC Inovar - HA Manager. O cliente aprova aqui cada acesso ao ecrã.
+url: https://ncinovar.com
+arch:
+  - aarch64
+  - amd64
+homeassistant: 2026.7.0
+startup: application
+boot: auto
+panel_icon: mdi:shield-home
+panel_title: NC Inovar
+panel_admin: false
+ingress: true
+ingress_port: 0
+# The host network is needed to listen only on the NetBird address and to see
+# which computer is connecting.
+host_network: true
+hassio_api: true
+hassio_role: manager
+homeassistant_api: true
+backup: hot
+options:
+  pairing_code: ""
+  zigbee2mqtt_topic: zigbee2mqtt
+  notify_services: []
+  keep_ha_mcp_off: true
+schema:
+  pairing_code: password
+  zigbee2mqtt_topic: str
+  notify_services:
+    - match(^notify\.[a-z0-9_]+$)
+  keep_ha_mcp_off: bool

@@ -1,0 +1,13 @@
+configuration:
+  pairing_code:
+    name: Código de ligação
+    description: Cole a linha completa mostrada no HA Manager. Funciona uma vez, durante 15 minutos.
+  zigbee2mqtt_topic:
+    name: Tópico do Zigbee2MQTT
+    description: Altere só se mudou o tópico base no Zigbee2MQTT.
+  notify_services:
+    name: Avisar estes telemóveis
+    description: "Serviços de notificação a usar quando a NC Inovar pede acesso. Exemplo: notify.mobile_app_telemovel_ana"
+  keep_ha_mcp_off:
+    name: Manter o HA-MCP desligado
+    description: Desliga o HA-MCP sempre que não há uma sessão autorizada.
